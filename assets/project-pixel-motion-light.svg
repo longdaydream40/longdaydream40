@@ -1,0 +1,51 @@
+<svg width="448" height="176" viewBox="0 0 448 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', system-ui, sans-serif; font-weight: 700; }
+    .body { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', system-ui, sans-serif; font-weight: 400; }
+    .badge { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', system-ui, sans-serif; font-weight: 600; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; font-weight: 600; }
+  </style>
+
+  <!-- Flat-cel Offset Shadow & Card -->
+  <rect x="10" y="10" width="430" height="158" rx="20" fill="#DCEEF9"/>
+  <rect x="6" y="6" width="430" height="158" rx="20" fill="#FFFFFF" stroke="#64829E" stroke-width="1.55"/>
+
+  <!-- Top pastel ribbon accent -->
+  <rect x="26" y="6" width="76" height="5" rx="2.5" fill="#84CBF0"/>
+
+  <!-- Category Pill -->
+  <g transform="translate(26, 22)">
+    <rect width="74" height="22" rx="11" fill="#E9F6FE" stroke="#C5DFEE" stroke-width="1"/>
+    <circle cx="12" cy="11" r="3.2" fill="#84CBF0"/>
+    <text x="43" y="15" text-anchor="middle" fill="#4EA5D6" font-size="11" class="badge">视觉工具</text>
+  </g>
+
+  <!-- Corner flat-cel vector motif -->
+  
+    <g transform="translate(364, 18)" opacity="0.92">
+      <rect x="14" y="10" width="34" height="28" rx="7" fill="#E9F6FE" stroke="#84CBF0" stroke-width="1.6"/>
+      <rect x="6" y="20" width="34" height="28" rx="7" fill="#FFFFFF" stroke="#64829E" stroke-width="1.4"/>
+      <path d="M14 38 L21 30 L27 36 L31 32 L36 38" stroke="#4EA5D6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="16" cy="27" r="2.6" fill="#FFB56F"/>
+    </g>
+
+  <!-- Project Title & Description -->
+  <text x="26" y="72" fill="#2B4055" font-size="18.5" class="title">pixel-motion</text>
+  <text x="26" y="96" fill="#536E87" font-size="13" class="body">面向二次元与素材处理的抠图小工具</text>
+  <text x="26" y="115" fill="#536E87" font-size="13" class="body">移除纯青背景并精细清理边缘溢色</text>
+
+  <!-- Tags + View Link Cue -->
+  
+    <g transform="translate(26, 128)">
+      <rect width="78" height="24" rx="12" fill="#E9F6FE" stroke="#84CBF0" stroke-width="1.15"/>
+      <text x="39" y="15.8" text-anchor="middle" fill="#2B4055" font-size="11" class="mono">Python</text>
+    </g>
+    <g transform="translate(114, 128)">
+      <rect width="87" height="24" rx="12" fill="#E9F6FE" stroke="#84CBF0" stroke-width="1.15"/>
+      <text x="43" y="15.8" text-anchor="middle" fill="#2B4055" font-size="11" class="mono">Imaging</text>
+    </g>
+  <g transform="translate(334, 128)">
+    <rect width="84" height="24" rx="12" fill="#F7FBFE" stroke="#C5DFEE" stroke-width="1.1"/>
+    <text x="42" y="15.8" text-anchor="middle" fill="#536E87" font-size="11" class="mono">OPEN ↗</text>
+  </g>
+</svg>

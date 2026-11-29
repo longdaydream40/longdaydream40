@@ -1,0 +1,51 @@
+name: Update XI AUTOMATION Profile Visuals
+
+on:
+  schedule:
+    # Every 6 hours (02:15, 08:15, 14:15, 20:15 Asia/Shanghai)
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_github_svgs.py"
+      - "scripts/rotate_footer.py"
+      - ".github/workflows/update-profile-visuals.yml"
+
+jobs:
+  update-visuals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh live dual-theme GitHub SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/generate_github_svgs.py
+
+      - name: Randomly rotate panoramic footer illustration
+        run: python3 scripts/rotate_footer.py
+
+      - name: Commit and push updated visuals
+        run: |
+          if git diff --quiet assets/live-*.svg README.md; then
+            echo "No visual changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/live-*.svg README.md
+          git commit -m "chore: refresh live visuals and rotate footer scene [skip ci]"
+          git push
