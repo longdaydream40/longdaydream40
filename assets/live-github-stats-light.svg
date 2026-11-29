@@ -45,7 +45,7 @@
     <rect width="132" height="90" rx="15" fill="#EBF8EF" stroke="#64829E" stroke-width="1.3"/>
     <circle cx="18" cy="20" r="4" fill="#94D6A8"/>
     <text x="29" y="24" fill="#536E87" font-size="11.5" class="label">年度贡献</text>
-    <text x="16" y="61" fill="#2B4055" font-size="28" class="num">86</text>
+    <text x="16" y="61" fill="#2B4055" font-size="28" class="num">87</text>
     <text x="16" y="79" fill="#58B376" font-size="9" class="mono">YEAR CONTRIBS</text>
   </g>
 
