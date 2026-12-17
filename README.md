@@ -120,6 +120,6 @@
 
 <!-- FOOTER_SCENE:START -->
 <p align="center">
-  <img src="./assets/footers/footer-d-homeward.png" alt="温曦归途 · XI AUTOMATION × WENXI" width="94%" />
+  <img src="./assets/footers/footer-a-pond.png" alt="秋池余韵 · XI AUTOMATION × WENXI" width="94%" />
 </p>
 <!-- FOOTER_SCENE:END -->
