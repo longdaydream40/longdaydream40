@@ -120,6 +120,6 @@
 
 <!-- FOOTER_SCENE:START -->
 <p align="center">
-  <img src="./assets/footers/footer-b-rod.png" alt="池畔歇竿 · XI AUTOMATION × WENXI" width="94%" />
+  <img src="./assets/footers/footer-c-koi.png" alt="浅溪双鱼 · XI AUTOMATION × WENXI" width="94%" />
 </p>
 <!-- FOOTER_SCENE:END -->
